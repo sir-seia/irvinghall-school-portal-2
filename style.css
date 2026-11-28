@@ -70,7 +70,7 @@ a:focus-visible, button:focus-visible, input:focus-visible {
 .hero {
   background-color: var(--orange);          /* shows while the picture loads */
   
-  background-image: url("src/hero.jpg");        /* the background picture */
+  background-image: url("SRC/hero.jpg");        /* the background picture */
   background-size: cover;
   background-position: center;
   background-repeat: no-repeat;
