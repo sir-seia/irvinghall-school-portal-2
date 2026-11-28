@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Log in – Irvinghall School</title>
+  <link rel="stylesheet" href="style.css">
+ 
+  <link rel="icon" href="favicon.ico" sizes="any">
+  <link rel="icon" href="favicon.png" type="image/png">
+</head>
+<body>
+
+  
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="site-name" href="index.html">
+        <img src="logo.png" alt="">   
+        Irvinghall School
+      </a>
+      <nav class="menu" aria-label="Main menu">
+        <a href="index.html">Home</a>
+        <a href="about.html">About us</a>
+        <a href="login.html" class="current">Log in</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- LOG IN: username, password and a button -->
+  <main class="page">
+    <div class="wrap">
+      <h1>Log in</h1>
+
+      <form class="login-form" id="login-form">
+        <div class="field">
+          <label for="username">Username</label>
+          <input id="username" autocomplete="username" required>
+        </div>
+        <div class="field">
+          <label for="password">Password</label>
+          <input id="password" type="password" autocomplete="current-password">
+        </div>
+        <button class="button" type="submit">Log in</button>
+      </form>
+    </div>
+  </main>
+
+<!-- <main class="page">
+  <div class="wrap">
+    <div class="userlist">
+      <h1>List of Registered Users</h1>
+      <div>
+            <button class="button" onclick="location.href='Miranda.html'">Sachiel Zephyr Miranda</button>
+            <button class="button" onclick="location.href='Bernaldez.html'">Elise Mialuz Bernaldez</button>
+            <button class="button" onclick="location.href='Pedines.html'">Prince Paul Pedines</button>
+            <button class="button" onclick="location.href='Tepase.html'">Shanine Grace Tepase</button>
+            <button class="button" onclick="location.href='Arroyo.html'">Peter Daniel Arroyo</button>
+            <button class="button" onclick="location.href='Libed.html'">Rafael Libed</button>
+            <button class="button" onclick="location.href='Lucillo.html'">Antonnio Wilfred Lucillo</button>
+      </div>
+</div>
+  </div>
+</main> -->
+
+  <!-- SCRIPT -->
+  <script type="module" src="login.js"></script>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <div class="wrap">© 2008 Irvinghall School</div>
+  </footer>
+</body>
+</html>

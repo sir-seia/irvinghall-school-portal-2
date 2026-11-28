@@ -1,0 +1,170 @@
+/* =========================================================
+   style.css – shared by index.html, about.html, login.html
+   Sections: 1 Colors  2 Base  3 Header  4 Content  5 Form  6 Footer  7 Mobile
+   ========================================================= */
+
+/* 1. COLORS AND FONTS – change the look of the whole site here */
+:root {
+  --orange: #FF5A00;
+  --yellow: #FFC800;
+  --ink:    #14110F;   /* text and borders */
+  --white:  #FFFFFF;
+  --font:   Arial, Helvetica, sans-serif;
+}
+
+/* 2. BASE – sharp edges everywhere, no rounded corners */
+*, *::before, *::after { box-sizing: border-box; border-radius: 0; }
+body {
+  margin: 0;
+  font: 18px/1.6 var(--font);
+  color: var(--ink);
+  background: var(--white);
+}
+a:focus-visible, button:focus-visible, input:focus-visible {
+  outline: 4px solid var(--ink);
+  outline-offset: 3px;
+}
+
+/* 3. HEADER – site name on the left, menu on the right */
+.site-header {
+  background: var(--yellow);
+  border-bottom: 4px solid var(--ink);
+}
+.header-inner {
+  background: var(--yellow);
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 0 24px;
+  display: flex;
+  justify-content: space-between;   /* name left, menu right */
+  align-items: stretch;
+}
+.site-name {
+  display: flex;
+  align-items: center;
+  gap: 12px;                        /* space between logo and name */
+  padding: 10px 0;
+  font-size: 24px;
+  font-weight: 900;
+  color: var(--ink);
+  text-decoration: none;
+}
+.site-name img { height: 60px; width: auto; }   /* logo size */
+.menu { display: flex; }
+.menu a {
+  display: flex;
+  align-items: center;
+  padding: 0 22px;
+  font-weight: 700;
+  color: var(--ink);
+  text-decoration: none;
+  border-left: 3px solid var(--ink);
+}
+.menu a:hover { background: var(--orange); }
+.menu a.current { background: var(--ink); color: var(--yellow); }   /* page you are on */
+
+
+.wrap { max-width: 1100px; margin: 0 auto; padding: 0 24px; }
+
+
+.hero {
+  background-color: var(--orange);          /* shows while the picture loads */
+  
+  background-image: url("hero.jpg");        /* the background picture */
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  border-bottom: 4px solid var(--ink);
+  aspect-ratio: 1394 / 694;
+  display: flex;
+ 
+  
+  align-items: flex-end;                    /* text at the bottom */
+  padding-bottom: 3vw;
+  color: var(--white);
+}
+.hero .wrap { width: 100%; }
+.hero h1 { font-size: clamp(24px, 3.4vw, 46px); line-height: 1.05; margin: 0 0 16px; max-width: 20ch; }
+
+/* Button (used on Home and in the form) */
+.button {
+  display: inline-block;
+  padding: 16px 28px;
+  font: 700 18px var(--font);
+  color: var(--yellow);
+  background: var(--ink);
+  border: 3px solid var(--ink);
+  text-decoration: none;
+  cursor: pointer;
+}
+.button:hover { background: var(--yellow); color: var(--ink); }
+
+/* About and Login pages */
+.page { padding: 72px 0 96px; }
+.page h1 { font-size: clamp(36px, 6vw, 64px); line-height: 1.05; margin: 0 0 24px; letter-spacing: -0.02em; }
+.page p  { max-width: 60ch; margin: 0 0 24px; }
+
+/* SA ABOUT TO DIFF PAGE */
+.facts { display: grid; grid-template-columns: repeat(3, 1fr); border: 3px solid var(--ink); margin-top: 40px; }
+.fact  { padding: 24px; border-right: 3px solid var(--ink); }
+.fact:last-child { border-right: 0; }
+.fact strong { display: block; font-size: 40px; line-height: 1; color: var(--orange); margin-bottom: 8px; }
+
+/* RECENT EVENTS */
+.events { display: grid; grid-template-rows: repeat(2, 1fr); border: 3px solid var(--ink); margin-top: 40px;}
+.event  { padding: 24px; border-right: 3px solid var(--ink); }
+.event:last-child { border-right: 0; }
+.event strong { display: block; font-size: 40px; line-height: 1; color: var(--yellow); margin-bottom: 8px; }
+.center {display: flex; justify-content: center; align-items: center;} /* usually used for images, aligns them to the center :P */
+
+/* LOG IN */
+.login-form { max-width: 420px; }
+.field { margin-bottom: 20px; }
+.field label { display: block; font-weight: 700; margin-bottom: 6px; }
+.field input {
+  width: 100%;
+  padding: 14px;
+  font: 18px var(--font);
+  border: 3px solid var(--ink);
+  background: var(--white);
+}
+.field input:focus { background: var(--yellow); }
+.login-form .button { width: 100%; margin-top: 8px; }
+.userlist {display: grid; grid-template-rows: 1, 1fr; border: 3px solid var(--ink); margin-top: 40px;} /* a list of links of each student's log-in pages */
+
+/* LOG IN PAGES(As in, each student's registered pages */
+
+.studentinfo {display: grid; grid-template-rows: repeat(1, 2fr); grid-template-columns: repeat(1, 2fr); padding: 30px; border: 3px solid var(--ink); align-items: center; background-color: #FFFFFF;}
+.studentinfo p, strong {color: var(--ink);}
+.studenttable {border: #FF5A00 5px solid; background: #FFC800; color: black;}
+
+
+.site-footer { border-top: 4px solid var(--ink); padding: 20px 0; font-size: 15px; }
+
+/* MOBILE DEV*/
+@media (max-width: 640px) {
+  .header-inner { flex-direction: column; }
+  .site-name { padding: 14px 0 10px; }
+  .menu { margin: 0 -24px; border-top: 3px solid var(--ink); }
+  .menu a { flex: 1; justify-content: center; padding: 14px 6px; font-size: 16px; }
+  .menu a:first-child { border-left: 0; }
+  .facts { grid-template-columns: 1fr; }
+  .fact { border-right: 0; border-bottom: 3px solid var(--ink); }
+  .fact:last-child { border-bottom: 0; }
+}
+
+/* OTHER DEV*/
+@media (max-width: 900px) {
+  .hero {
+    aspect-ratio: auto;
+    display: block;
+    background-size: 100% auto;
+    background-position: top center;
+    padding: calc(100vw * 694 / 1394 + 28px) 0 36px;   /* leaves room for the picture on top */
+    color: var(--ink);
+  }
+  .hero h1 { font-size: 30px; }
+}
+
+
+/* DATABASE*/

@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Register – Irvinghall School</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" href="favicon.ico" sizes="any">
+    <link rel="icon" href="favicon.png" type="image/png">
+</head>
+<body>
+
+    <header class="site-header">
+        <div class="header-inner">
+            <a class="site-name" href="index.html">
+                <img src="logo.png" alt="">
+                Irvinghall School
+            </a>
+
+            <nav class="menu" aria-label="Main menu">
+                <a href="index.html">Home</a>
+                <a href="about.html">About us</a>
+                <a href="login.html">Log in</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="page">
+        <div class="wrap">
+
+            <h1>Student Registration</h1>
+
+            <form class="login-form" id="register-form">
+
+                <div class="field">
+                    <label for="fullname">Full Name</label>
+                    <input id="fullname" type="text"
+                        autocomplete="name" required>
+                </div>
+
+                <div class="field">
+                    <label for="email">Student Email</label>
+                    <input id="email" type="email"
+                        autocomplete="email" required>
+                </div>
+
+                <div class="field">
+                    <label for="password">Password</label>
+                    <input id="password" type="password"
+                        autocomplete="new-password"
+                        minlength="8" required>
+                </div>
+
+                <div class="field">
+                    <label for="confirm-password">
+                        Confirm Password
+                    </label>
+                    <input id="confirm-password" type="password"
+                        autocomplete="new-password" required>
+                </div>
+
+                <button class="button" type="submit">
+                    Create Account
+                </button>
+
+                <p id="message" role="status"></p>
+
+            </form>
+
+            <p>Already have an account?
+                <a href="login.html">Log in</a>
+            </p>
+
+        </div>
+    </main>
+
+    <footer class="site-footer">
+        <div class="wrap">
+            © 2026 Irvinghall School
+        </div>
+    </footer>
+
+    <script type="module" src="register.js"></script>
+
+</body>
+</html>
